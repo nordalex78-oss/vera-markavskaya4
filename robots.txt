@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://vera-markavskay.ru/sitemap.xml
